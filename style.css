@@ -1,0 +1,425 @@
+@font-face {
+  font-family: "Cinzel Bold";
+  src: url(assets/fonts/CinzelDecorative/CinzelDecorative-Bold.ttf);
+  font-style: normal;
+}
+@font-face {
+  font-family: "Cinzel Regular";
+  src: url(assets/fonts/CinzelDecorative/CinzelDecorative-Regular.ttf);
+  font-style: normal;
+  font-weight: normal;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(assets/fonts/Inter/Inter-VariableFont.ttf);
+  font-style: normal;
+}
+
+
+
+html, body {
+    background-color: rgb(0, 0, 0);
+    color: #fff;
+    width: 100%;
+    height: 100%;
+    font-family: "Inter";
+    scrollbar-width: thin;
+    scrollbar-color: #803103 #000000;
+}
+
+.navbar {
+  border: 1.5px solid hsla(0, 0%, 100%, 0.177);
+  background: hsla(0, 0%, 0%, 0.13);
+  backdrop-filter: blur(3px);
+}
+
+.navbar a.active {
+  border: 3px solid hsla(0, 0%, 100%, 0.4);
+  background: hsla(0, 0%, 100%, 0.3);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 8px 1px hsl(0, 0%, 100%, 0.3);
+}
+
+.textBGHover:hover {
+  border: 1px solid hsla(0, 0%, 100%, 0.3);
+  background: hsla(0, 0%, 100%, 0.2);
+  backdrop-filter: blur(2px);
+  box-shadow: inset 0 0 2px 1px hsl(0, 0%, 100%, 0.3);
+}
+.heading {
+  font-family: "Cinzel Regular";
+}
+.name {
+  font-family: "Cinzel Regular";
+}
+.contact .heading {
+  font-family: "Cinzel Bold";
+}
+
+.resume-container .btn {
+  border: 0 solid #fff;
+  font-size: 1.3rem;
+  color: #000000;
+  background: linear-gradient(100deg, #F4F4F4 0%, #9eb8b4 50%, #8ac4bb 100%);
+  border-radius: 50px;
+  position: relative;
+  transition: all 0.1s ease-in-out;
+  z-index: 40;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.resume-container .btn::after{
+  content: "";
+  position: absolute;
+  height: 90%;
+  width: 97%;
+  background: linear-gradient(to bottom, #acadad 0%, #7d9e98 100%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: inherit;
+  z-index: -1;
+}
+.resume-container .btn:hover {
+  color: #703301;
+  background: transparent;
+}
+
+.resume-container .btn:active {
+  transform: scale(0.9);
+}
+#projects h1 {
+  font-family: "Cinzel Bold";
+}
+.contact-container {
+  border: 1px solid hsla(0, 0%, 100%, 0.3);
+  background: hsla(0, 0%, 100%, 0.2);
+  backdrop-filter: blur(2px);
+  box-shadow: inset 0 0 2px 1px hsl(0, 0%, 100%, 0.3);
+}
+
+.contact-container .btn {
+  color: #000000;
+  border-radius: 50px;
+  position: relative;
+  transition: all 0.1s ease-in-out;
+  z-index: 10;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.contact-container .btn:hover {
+  transform: scale(1.2);
+  background: transparent;
+}
+
+.contact-container .btn:active {
+  transform: scale(0.9);
+}
+.FrontEnd{
+  transition: 0.2s all ease-in-out;
+}
+
+.FrontEnd:hover {
+  transform: rotate(-2deg) scale(1.02);
+  
+}
+.DevTools{
+  transition: 0.2s all ease-in-out;
+}
+
+.DevTools:hover {
+  transform: rotate(2deg) scale(1.02);
+  
+}
+.BackEnd{
+  transition: 0.2s all ease-in-out;
+}
+
+.BackEnd:hover {
+  transform: rotate(-2deg) scale(1.02); 
+}
+
+.projects, .project-desc, .project-title, .layer {
+  transition: all 0.2s ease-in-out;
+}
+.project-desc{
+  box-shadow: inset 0 0 2px 1px hsla(0, 0%, 0%, 0.5);
+   backdrop-filter: blur(3px);
+   color: #ffffffe7;
+   opacity: 0;
+}
+.projects:hover {
+  transform: scale(1.05);
+  
+}
+.projects:hover .project-title{
+  opacity: 100%;
+}
+.projects:hover .project-desc{
+  opacity: 100%;
+}
+.projects:hover .layer {
+ opacity: 60%;
+}
+
+.newBtn {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.newBtn::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #F4F4F4;
+  bottom: -100%;
+  left: -0.5%;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.newBtn:active {
+  transform: scale(0.89);
+}
+.newBtn:hover::after {
+  bottom: 0;
+}
+
+.newBtn:hover h4 {
+  z-index: 9;
+  position: relative;
+  color: #000000;
+}
+
+/* Mobile Navbar */
+/* Mobile Bottom Navbar */
+.mobile-nav {
+  border-top: 1.5px solid hsla(0, 0%, 100%, 0.177);
+  background: hsla(0, 0%, 0%, 0.13);
+  backdrop-filter: blur(8px);
+}
+
+.mobile-nav a {
+  transition: all 0.2s ease-in-out;
+}
+
+.mobile-nav a.active svg {
+  stroke: #f97316; /* orange-400 */
+  filter: drop-shadow(0 0 6px rgba(249,115,22,0.6));
+}
+
+.mobile-nav a:hover {
+  color: #fff;
+}
+
+
+
+/* Ensure sections are not hidden behind fixed navbars */
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 60px; /* Space for bottom navbar */
+    padding-top: 50px;   /* Space for top header */
+  }
+
+  .projects.project-1,
+  .FrontEnd,
+  .DevTools,
+  .BackEnd {
+    width: 90vw !important; /* make cards fit nicely */
+  }
+
+  .profile-image {
+    width: 60vw !important;
+  }
+
+  h1.heading {
+    font-size: 2.5rem !important;
+  }
+
+  h3 {
+    font-size: 1.2rem !important;
+  }
+}
+/* Tablet (<=1024px) */
+@media (max-width: 1024px) {
+  /* Hero */
+  #home h1.heading {
+    font-size: 4rem !important;
+    text-align: center;
+  }
+  #home h3 {
+    font-size: 2rem !important;
+    text-align: center;
+  }
+  #home p {
+    position: static !important;
+    margin-top: 1rem;
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  #home .resume-container {
+    position: static !important;
+    margin-top: 1.5rem;
+  }
+
+  /* Technologies: 2 per row */
+  #technologies {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  #technologies > div {
+    width: 45% !important;
+  }
+
+  /* Projects: 2 per row */
+  .projects-container {
+    gap: 1rem;
+  }
+  .projects-container > a,
+  .projects-container > div {
+    width: 45% !important;
+  }
+}
+
+/* Mobile (<=768px) */
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 60px; /* Space for bottom nav */
+    padding-top: 60px;    /* Space for top header */
+  }
+
+  /* Hero: Stack */
+  #home .profile-image {
+    position: static !important;
+    width: 60vw !important;
+    margin: 0 auto;
+  }
+  #home h1.heading {
+    font-size: 2.2rem !important;
+    text-align: center;
+  }
+  #home h3 {
+    font-size: 1.4rem !important;
+    text-align: center;
+  }
+  #home p {
+    font-size: 0.9rem !important;
+  }
+
+  /* Skills section icons */
+  #special-skills {
+    gap: 1rem !important;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #special-skills > div {
+    width: 20% !important;
+    min-width: 60px;
+  }
+
+  /* Technologies: stack vertically */
+  #technologies {
+    flex-direction: column;
+    align-items: center;
+  }
+  #technologies > div {
+    width: 90% !important;
+  }
+
+  /* Projects: 1 per row */
+  .projects-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .projects-container > a,
+  .projects-container > div {
+    width: 90% !important;
+  }
+
+/* Contact Section Responsive */
+
+/* Tablet (<=1024px) */
+@media (max-width: 1024px) {
+  #contact {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+
+  #contact .contact {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+
+  #contact .heading {
+    position: static !important;
+    font-size: 3rem !important;
+    margin: 0.5rem 0;
+    text-align: center;
+  }
+
+  #contact .profile-image {
+    position: static;
+    width: 40vw !important;
+    margin: 1rem 0;
+    opacity: 1;
+  }
+
+  #contact .contact-container {
+    position: static !important;
+    margin-top: 1.5rem;
+  }
+}
+
+/* Mobile (<=768px) */
+@media (max-width: 768px) {
+  #contact {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  #contact .heading {
+    position: static !important;
+    font-size: 2rem !important;
+    margin: 0.25rem 0;
+  }
+
+  /* Hide profile image completely on mobile */
+  #contact .profile-image {
+    display: none !important;
+  }
+
+  #contact h2 {
+    font-size: 1.6rem !important;
+  }
+
+  #contact h3 {
+    font-size: 1rem !important;
+  }
+
+  #contact .contact-container {
+    position: static !important;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    justify-content: center;
+    margin-left: 2.8rem;
+  }
+
+  #contact .btn {
+    width: 2.5rem !important;
+    height: 2.5rem !important;
+  }
+}
+
+}
